@@ -1362,11 +1362,12 @@ body {
 
 
 /* Compact hero action buttons - aligned in one row */
+/* Compact hero action buttons */
 .hero-buttons {
     display: flex;
     align-items: center;
     justify-content: flex-start;
-    gap: 20px;
+    gap: 12px;
     flex-wrap: wrap;
     width: fit-content;
     max-width: 100%;
@@ -1374,15 +1375,15 @@ body {
 }
 
 .hero-action {
-    min-height: 62px;
+    min-height: 55px;
     box-sizing: border-box;
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 12px;
-    padding: 0 30px;
+    gap: 10px;
+    padding: 0 20px;
     border-radius: 15px;
-    font-size: 16px;
+    font-size: 14px;
     font-weight: 800;
     line-height: 1;
     text-decoration: none;
@@ -1391,9 +1392,9 @@ body {
 }
 
 .hero-action svg {
-    width: 23px;
-    height: 23px;
-    flex: 0 0 23px;
+    width: 20px;
+    height: 20px;
+    flex: 0 0 20px;
     fill: none;
     stroke: currentColor;
     stroke-width: 2.8;
@@ -1402,29 +1403,82 @@ body {
 }
 
 .hire-btn {
-    min-width: 190px;
+    min-width: 155px;
     color: #061316;
     background: var(--primary);
     box-shadow: 0 8px 25px rgba(0, 229, 238, .2);
 }
-.hire-btn svg { fill: currentColor; stroke-width: 1.4; }
+
+.hire-btn svg {
+    fill: currentColor;
+    stroke-width: 1.4;
+}
+
 .work-btn {
-    min-width: 213px;
+    min-width: 180px;
     color: #f2f7f8;
     background: rgba(255,255,255,.025);
     border: 1px solid rgba(180,205,211,.22);
 }
+
 .resume-btn {
-    min-width: 188px;
+    min-width: 155px;
     color: var(--primary);
     background: rgba(0,229,238,.025);
     border: 1px solid rgba(0,229,238,.45);
 }
-.resume-download-icon { width: 23px !important; height: 23px !important; flex-basis: 23px !important; }
-.hero-action:hover { transform: translateY(-4px); }
-.hire-btn:hover { box-shadow: 0 12px 30px rgba(0,229,238,.32); }
-.work-btn:hover, .resume-btn:hover { background: rgba(0,229,238,.09); border-color: var(--primary); }
-.hero-action:focus-visible { outline: 3px solid var(--primary); outline-offset: 4px; }
+
+.resume-download-icon {
+    width: 20px !important;
+    height: 20px !important;
+    flex-basis: 20px !important;
+}
+
+.hero-action:hover {
+    transform: translateY(-4px);
+}
+
+.hire-btn:hover {
+    box-shadow: 0 12px 30px rgba(0,229,238,.32);
+}
+
+.work-btn:hover,
+.resume-btn:hover {
+    background: rgba(0,229,238,.09);
+    border-color: var(--primary);
+}
+
+.hero-action:focus-visible {
+    outline: 3px solid var(--primary);
+    outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+    .hero-buttons {
+        justify-content: center;
+        gap: 12px;
+        width: 100%;
+    }
+
+    .hero-action {
+        min-height: 54px;
+        padding: 0 19px;
+        font-size: 14px;
+        border-radius: 12px;
+    }
+
+    .hire-btn,
+    .work-btn,
+    .resume-btn {
+        min-width: 0;
+    }
+
+    .hero-action svg {
+        width: 20px;
+        height: 20px;
+        flex-basis: 20px;
+    }
+}
 
 @media (max-width: 600px) {
     .hero-buttons { justify-content: center; gap: 12px; width: 100%; }
