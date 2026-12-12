@@ -15,7 +15,6 @@
     padding: 0;
     box-sizing: border-box;
     scroll-behavior: smooth;
-    
 }
 
 body {
@@ -1359,3 +1358,56 @@ body {
 @media(max-width:850px){.research-feature{grid-template-columns:1fr}.research-side{min-height:220px;flex-direction:row;align-items:center;border-right:0;border-bottom:1px solid rgba(0,229,238,.14)}.research-orbit{width:145px;height:145px}.research-orbit span{font-size:36px}.research-main{padding:32px}.internship-stage{grid-template-columns:1fr;gap:20px}.internship-intro{min-height:0;padding:0 0 20px}.internship-stamp{right:15px;bottom:15px}.experience-layout{grid-template-columns:90px 1fr;gap:22px}}
 @media(max-width:600px){.research-side{min-height:175px;padding:20px}.research-orbit{width:115px;height:115px}.research-orbit:before{inset:11px}.research-orbit:after{inset:25px}.research-orbit span{font-size:29px}.research-main{padding:25px 22px}.research-main h3{font-size:20px}.research-footer{font-size:10px}.experience-layout{grid-template-columns:1fr;gap:12px}.experience-rail{flex-direction:row;align-items:center;gap:12px;padding:0}.experience-rail strong{font-size:35px;margin:0}.rail-line{height:1px;min-height:0;min-width:25px;flex:1;margin:0;background:linear-gradient(90deg,var(--primary),transparent)}.rail-caption{writing-mode:initial;transform:none;font-size:8px}.experience-feature{padding:27px 23px}.experience-feature h3{font-size:27px}.internship-intro h3{max-width:280px}.internship-stamp{width:70px;height:70px;right:0;bottom:10px}.internship-feature{padding:27px 23px}.internship-feature h3{font-size:22px}.education-journey:before{left:19px}.education-entry{grid-template-columns:40px 1fr;gap:14px}.education-marker{width:40px;height:40px}.education-card{padding:24px 20px}.education-card h3{font-size:18px;margin-top:19px}.education-watermark{font-size:65px;right:12px;top:38px}.education-card-bottom{font-size:8px}}
 @media(prefers-reduced-motion:reduce){.research-orbit:before,.research-orbit:after{animation:none}.research-feature,.experience-feature,.internship-feature,.education-card{transition:none}}
+
+
+/* Large Resume Download Button */
+.resume-btn {
+    width: min(100%, 478px);
+    min-height: 156px;
+    padding: 24px 34px;
+    border: 2px solid var(--primary);
+    border-radius: 36px;
+    color: var(--primary);
+    background: rgba(0, 255, 230, 0.025);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 26px;
+    font-size: clamp(32px, 5vw, 46px);
+    font-weight: 800;
+    line-height: 1;
+    text-decoration: none;
+    transition: transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+}
+
+.resume-download-icon {
+    width: 56px;
+    height: 56px;
+    flex: 0 0 56px;
+}
+
+.resume-btn:hover {
+    background: rgba(0, 255, 230, 0.09);
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(0, 255, 230, 0.12);
+}
+
+.resume-btn:focus-visible {
+    outline: 3px solid var(--primary);
+    outline-offset: 5px;
+}
+
+@media (max-width: 600px) {
+    .resume-btn {
+        min-height: 112px;
+        border-radius: 27px;
+        gap: 18px;
+        padding: 20px 24px;
+        font-size: 34px;
+    }
+    .resume-download-icon {
+        width: 44px;
+        height: 44px;
+        flex-basis: 44px;
+    }
+}
