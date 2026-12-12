@@ -1361,57 +1361,74 @@ body {
 @media(prefers-reduced-motion:reduce){.research-orbit:before,.research-orbit:after{animation:none}.research-feature,.experience-feature,.internship-feature,.education-card{transition:none}}
 
 
-/* Large Resume Download Button */
-.resume-btn {
-    width: 478px;
+/* Compact hero action buttons - aligned in one row */
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;
+    flex-wrap: wrap;
+    width: fit-content;
     max-width: 100%;
-    min-height: 156px;
+    margin-top: 35px;
+}
+
+.hero-action {
+    min-height: 62px;
     box-sizing: border-box;
-    flex: 0 1 478px;
-    padding: 24px 34px;
-    border: 2px solid var(--primary);
-    border-radius: 36px;
-    color: var(--primary);
-    background: rgba(0, 255, 230, 0.025);
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 26px;
-    font-size: clamp(32px, 5vw, 46px);
+    gap: 12px;
+    padding: 0 30px;
+    border-radius: 15px;
+    font-size: 16px;
     font-weight: 800;
     line-height: 1;
     text-decoration: none;
-    transition: transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+    white-space: nowrap;
+    transition: transform .25s ease, background .25s ease, box-shadow .25s ease, border-color .25s ease;
 }
 
-.resume-download-icon {
-    width: 56px;
-    height: 56px;
-    flex: 0 0 56px;
+.hero-action svg {
+    width: 23px;
+    height: 23px;
+    flex: 0 0 23px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
 }
 
-.resume-btn:hover {
-    background: rgba(0, 255, 230, 0.09);
-    transform: translateY(-4px);
-    box-shadow: 0 12px 32px rgba(0, 255, 230, 0.12);
+.hire-btn {
+    min-width: 190px;
+    color: #061316;
+    background: var(--primary);
+    box-shadow: 0 8px 25px rgba(0, 229, 238, .2);
 }
-
-.resume-btn:focus-visible {
-    outline: 3px solid var(--primary);
-    outline-offset: 5px;
+.hire-btn svg { fill: currentColor; stroke-width: 1.4; }
+.work-btn {
+    min-width: 213px;
+    color: #f2f7f8;
+    background: rgba(255,255,255,.025);
+    border: 1px solid rgba(180,205,211,.22);
 }
+.resume-btn {
+    min-width: 188px;
+    color: var(--primary);
+    background: rgba(0,229,238,.025);
+    border: 1px solid rgba(0,229,238,.45);
+}
+.resume-download-icon { width: 23px !important; height: 23px !important; flex-basis: 23px !important; }
+.hero-action:hover { transform: translateY(-4px); }
+.hire-btn:hover { box-shadow: 0 12px 30px rgba(0,229,238,.32); }
+.work-btn:hover, .resume-btn:hover { background: rgba(0,229,238,.09); border-color: var(--primary); }
+.hero-action:focus-visible { outline: 3px solid var(--primary); outline-offset: 4px; }
 
 @media (max-width: 600px) {
-    .resume-btn {
-        min-height: 112px;
-        border-radius: 27px;
-        gap: 18px;
-        padding: 20px 24px;
-        font-size: 34px;
-    }
-    .resume-download-icon {
-        width: 44px;
-        height: 44px;
-        flex-basis: 44px;
-    }
+    .hero-buttons { justify-content: center; gap: 12px; width: 100%; }
+    .hero-action { min-height: 54px; padding: 0 19px; font-size: 14px; border-radius: 12px; }
+    .hire-btn, .work-btn, .resume-btn { min-width: 0; }
+    .hero-action svg { width: 20px; height: 20px; flex-basis: 20px; }
 }
