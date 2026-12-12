@@ -207,6 +207,7 @@ button {
     gap: 15px;
     margin-top: 35px;
     flex-wrap: wrap;
+    align-items: center; /* Prevent Contact Me from stretching to Resume height */
 }
 
 .btn {
@@ -1362,8 +1363,11 @@ body {
 
 /* Large Resume Download Button */
 .resume-btn {
-    width: min(100%, 478px);
+    width: 478px;
+    max-width: 100%;
     min-height: 156px;
+    box-sizing: border-box;
+    flex: 0 1 478px;
     padding: 24px 34px;
     border: 2px solid var(--primary);
     border-radius: 36px;
